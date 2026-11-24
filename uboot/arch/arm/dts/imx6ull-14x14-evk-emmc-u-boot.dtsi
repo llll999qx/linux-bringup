@@ -1,0 +1,22 @@
+// SPDX-License-Identifier: GPL-2.0+
+/*
+ * Copyright 2023 NXP
+ */
+
+#include "imx6ull-14x14-evk-u-boot.dtsi"
+/ {
+	obc_mmc_part {
+		obcpart = "obc-mmc";
+
+		partitions {
+			compatible = "fixed-partitions";
+			#address-cells = <1>;
+			#size-cells = <1>;
+
+			partition@4000 {
+				label = "uboot";
+				reg = <0x00004000 0x00400000>;
+			};
+		};
+	};
+};
