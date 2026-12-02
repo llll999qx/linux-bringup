@@ -8,14 +8,25 @@
 	obc_mmc_part {
 		obcpart = "obc-mmc";
 
+		/* eMMC：设备 1，用户区 0 */
+		mmc-dev = <1>;
+		mmc-hwpart = <0>;
+
 		partitions {
 			compatible = "fixed-partitions";
 			#address-cells = <1>;
 			#size-cells = <1>;
 
-			partition@4000 {
-				label = "uboot";
-				reg = <0x00004000 0x00400000>;
+			/* A：偏移 1 MiB，容量 1 MiB */
+			partition@100000 {
+				label = "fdt0";
+				reg = <0x00100000 0x00100000>;
+			};
+
+			/* B：偏移 42 MiB，容量 1 MiB */
+			partition@2a00000 {
+				label = "fdt1";
+				reg = <0x02a00000 0x00100000>;
 			};
 		};
 	};

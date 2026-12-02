@@ -20,7 +20,11 @@ obj-y += version.o
 obj-y += board_f.o
 obj-y += board_r.o
 obj-y += obc_start.o
+obj-y += obc_fdt_package.o
 
+obj-y += obc_start.o
+obj-y += obc_fdt_package.o
+obj-y += obc_fdt_load.o
 
 ifdef CONFIG_$(PHASE_)SYS_THUMB_BUILD
 ifneq ($(CONFIG_SYS_ARM_ARCH),7)
