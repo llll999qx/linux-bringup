@@ -1,0 +1,6 @@
+6.12.3
+#define UTS_VERSION "#3 SMP PREEMPT Tue Nov 24 22:10:58 CST 2026"
+#define UTS_MACHINE		"arm"
+#define LINUX_COMPILE_BY	"xq999"
+#define LINUX_COMPILE_HOST	"xq999-virtual-machine"
+#define LINUX_COMPILER		"arm-none-linux-gnueabihf-gcc (Arm GNU Toolchain 11.3.Rel1) 11.3.1 20220712, GNU ld (Arm GNU Toolchain 11.3.Rel1) 2.38.20220708"
